@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[21475,["/propozice-knedlin-next/_next/static/chunks/0yh.gxh8-i7kv.js","/propozice-knedlin-next/_next/static/chunks/0u5dw0b1oagrw.js"],"ViewportBoundary"]
+3:I[21475,["/propozice-knedlin-next/_next/static/chunks/0yh.gxh8-i7kv.js","/propozice-knedlin-next/_next/static/chunks/0u5dw0b1oagrw.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0F43A9"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Knedlín — Žijte na plný knedlík | Bistro Praha 1"}],["$","meta","1",{"name":"description","content":"Bistro Knedlín na Národní 24 v Praze 1. Více než 25 příchutí čerstvých knedlíků — sladké, slané, vegan i bezlepkové. Rozvoz Wolt & Dáme jídlo."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"meeGWT8iucJEo_QCB2U_M"}
